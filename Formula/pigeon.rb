@@ -1,8 +1,8 @@
 class Pigeon < Formula
   desc "Messaging between coding agents"
   homepage "https://github.com/zayedu/pigeon"
-  url "https://github.com/zayedu/pigeon/archive/refs/tags/v0.2.2.tar.gz"
-  sha256 "ecbf4ecbbc0dc7e895eedb3a8412e00f1ea6909dbef441ee9e130defae1573ae"
+  url "https://github.com/zayedu/pigeon/archive/refs/tags/v0.2.3.tar.gz"
+  sha256 "9d567f5568a5a65a1376b66b7dc441e5af9106e8b7f679a7df39f82baa17e3d0"
   license "MIT"
 
   depends_on "uv" => :build
